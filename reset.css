@@ -1,0 +1,28 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box; 
+}
+/* fit the padding and border inside that measurement instead of adding them onto the outside. */
+* {
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+img,
+picture,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}

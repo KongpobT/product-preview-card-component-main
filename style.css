@@ -1,0 +1,142 @@
+:root {
+    --space-5px: calc(5/16*1rem);
+    --space-8px: calc(8/16*1rem);
+    --space-12px: calc(12/16*1rem);
+    --space-24px: calc(24/16*1rem);
+    --space-36px: calc(36/16*1rem);
+    --space-40px: calc(40/16*1rem);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    min-height: 100vh;
+    margin: 0;
+    background-color: hsl(30, 38%, 92%);
+}
+
+h1, .price {
+    font-size: 2rem;
+    font-family: "Fraunces", serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+}
+
+.tag {
+    font-family: "Montserrat", sans-serif;
+    font-size: var(--space-12px);
+    font-weight: 500;
+    color: hsl(228, 12%, 48%);
+    text-transform: uppercase;
+    letter-spacing: var(--space-5px);
+    line-height: 120%;
+}
+
+.name {
+    line-height: 100%;
+}
+
+p {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 0.875rem;
+    line-height: 160%;
+    color: hsl(228, 12%, 48%);
+}
+
+.price {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    line-height: 100%;
+}
+
+.current-price {
+    color: hsl(158, 36%, 37%);
+}
+
+.strike-price {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 0.8125rem;
+    text-decoration: line-through;
+    color: hsl(228, 12%, 48%);
+}
+
+button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 1rem 2rem;
+    background-color: hsl(158, 36%, 37%);
+    color: hsl(0, 0%, 100%);
+    border-radius: 0.5rem;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    line-height: 110%;
+    font-size: 0.875rem;
+}
+
+button:hover,
+button:focus-visible {
+    background-color: hsl(158, 42%, 18%);
+}
+
+picture {
+    width: 100%;
+    height: 21.375rem;
+}
+
+
+picture img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card {
+    max-width: 21.875rem;
+    border-radius: var(--space-8px);
+    overflow: hidden;
+    background-color: hsl(0, 0%, 100%);
+}
+
+.card .title {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.card .content{
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    padding: 2rem;
+    gap: var(--space-24px);
+}
+footer {
+    margin-top: 1rem;
+}
+
+@media (min-width: 48rem) {
+    .card {
+        display: flex;
+        flex-direction: row;
+        max-width: 37.5rem;
+    }
+
+    .card picture, .card .content {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .card picture {
+        height: auto;
+    }
+}
