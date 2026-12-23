@@ -140,6 +140,7 @@ footer {
     .card picture, .card .content {
         flex: 1;
         min-width: 0;
+        max-width: 18.75rem;
     }
 
     .card picture {
