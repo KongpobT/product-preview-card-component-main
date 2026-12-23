@@ -131,6 +131,10 @@ footer {
         max-width: 37.5rem;
     }
 
+    .card .content {
+        gap: 2rem;
+    }
+
     .card picture, .card .content {
         flex: 1;
         min-width: 0;
